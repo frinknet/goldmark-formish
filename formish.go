@@ -3,6 +3,7 @@ package formish
 import (
 	"bytes"
 	"fmt"
+	"io"
 	"strings"
 
 	"github.com/yuin/goldmark"
@@ -64,6 +65,21 @@ func Render(source []byte) ([]byte, error) {
 	}
 
 	return buf.Bytes(), nil
+}
+
+// RenderStdin reads Markdown from r and writes rendered HTML to w.
+// It is the stdin-to-stdout entry point used by the container.
+func RenderStdin(r io.Reader, w io.Writer) error {
+	data, err := io.ReadAll(r)
+	if err != nil {
+		return err
+	}
+	out, err := Render(data)
+	if err != nil {
+		return err
+	}
+	_, err = w.Write(out)
+	return err
 }
 
 // segment is a piece of the source, either formish or regular markdown.

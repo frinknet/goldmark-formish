@@ -1,0 +1,16 @@
+!#contact POST /contact
+
+--(Contact Us)
+
+#name*: Name
+____:"John Doe"
+
+#email*: Email
+____:"you@example.com"
+
+#message: Message
+____
+
+([ Send Message ])#submit:submit
+
+!/#

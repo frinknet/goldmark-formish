@@ -18,7 +18,7 @@ RUN --mount=type=cache,id=gomod,target=/go/pkg/mod \
     go mod tidy
 
 RUN CGO_ENABLED=0 GOOS=linux \
-    go build -trimpath -ldflags="-s -w" -o /bin/goldmark-formish ./cmd/goldmark-formish
+    go build -trimpath -ldflags="-s -w" -o /bin/goldmark-formish ./cmd/cli
 
 ENTRYPOINT ["/bin/goldmark-formish"]
 CMD [""]

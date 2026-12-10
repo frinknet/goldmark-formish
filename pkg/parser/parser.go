@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"goldmark-formish/pkg/ast"
+	"github.com/frinknet/goldmark-formish/pkg/ast"
 )
 
 // Parse converts formish text into an ast.Form.

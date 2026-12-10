@@ -12,7 +12,7 @@ import (
 	"io"
 	"os"
 
-	formish "goldmark-formish"
+	formish "github.com/frinknet/goldmark-formish"
 )
 
 func main() {

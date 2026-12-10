@@ -8,9 +8,9 @@ import (
 
 	"github.com/yuin/goldmark"
 
-	"goldmark-formish/pkg/extender"
-	"goldmark-formish/pkg/parser"
-	"goldmark-formish/pkg/renderer"
+	"github.com/frinknet/goldmark-formish/pkg/extender"
+	"github.com/frinknet/goldmark-formish/pkg/parser"
+	"github.com/frinknet/goldmark-formish/pkg/renderer"
 )
 
 // New returns a Goldmark processor configured with the formish extension.

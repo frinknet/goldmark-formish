@@ -5,7 +5,7 @@ import (
 	"html"
 	"strings"
 
-	"goldmark-formish/pkg/ast"
+	"github.com/frinknet/goldmark-formish/pkg/ast"
 )
 
 // Render converts an ast.Form into an HTML string.

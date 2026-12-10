@@ -1,4 +1,4 @@
-module goldmark-formish
+module github.com/frinknet/goldmark-formish
 
 go 1.27
 

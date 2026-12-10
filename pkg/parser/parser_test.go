@@ -3,7 +3,7 @@ package parser
 import (
 	"testing"
 
-	"goldmark-formish/pkg/ast"
+	"github.com/frinknet/goldmark-formish/pkg/ast"
 )
 
 func TestParseFormOpen(t *testing.T) {

@@ -10,8 +10,8 @@ import (
 	"github.com/yuin/goldmark/text"
 	"github.com/yuin/goldmark/util"
 
-	formishparser "goldmark-formish/pkg/parser"
-	formishrenderer "goldmark-formish/pkg/renderer"
+	formishparser "github.com/frinknet/goldmark-formish/pkg/parser"
+	formishrenderer "github.com/frinknet/goldmark-formish/pkg/renderer"
 )
 
 // kindFormish is the goldmark node kind for formish blocks.

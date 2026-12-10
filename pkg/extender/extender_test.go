@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	formish "goldmark-formish"
+	formish "github.com/frinknet/goldmark-formish"
 )
 
 func TestRenderFormishBlockWithMarkdown(t *testing.T) {

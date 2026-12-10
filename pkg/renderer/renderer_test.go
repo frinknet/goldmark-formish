@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"goldmark-formish/pkg/ast"
+	"github.com/frinknet/goldmark-formish/pkg/ast"
 )
 
 func TestRenderTextInput(t *testing.T) {

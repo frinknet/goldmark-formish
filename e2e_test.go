@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	formish "goldmark-formish"
+	formish "github.com/frinknet/goldmark-formish"
 )
 
 func TestGoldenFixtures(t *testing.T) {
